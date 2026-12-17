@@ -1,0 +1,8 @@
+[
+  {"sku": "TSHIRT-01", "name": "Classic Tee",          "price": 19.99, "category": "apparel",     "stock": 40},
+  {"sku": "HOOD-01",   "name": "Zip Hoodie",           "price": 49.50, "category": "apparel",     "stock": 15},
+  {"sku": "MUG-01",    "name": "Ceramic Mug",          "price": 12.00, "category": "home",        "stock": 60},
+  {"sku": "BOTTLE-01", "name": "Steel Water Bottle",   "price": 24.95, "category": "home",        "stock": 4},
+  {"sku": "CAP-01",    "name": "Baseball Cap",         "price": 17.25, "category": "accessories", "stock": 22},
+  {"sku": "TOTE-01",   "name": "Canvas Tote Bag",      "price": 14.00, "category": "accessories", "stock": 3}
+]
